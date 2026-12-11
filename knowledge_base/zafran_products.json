@@ -1,0 +1,395 @@
+{
+    "currency": "PKR",
+    "categories": [
+        "Burgers",
+        "BBQ",
+        "Desi",
+        "Italian"
+    ],
+    "products": [
+        {
+            "name": "Zafrani Beef Burger",
+            "category": "Burgers",
+            "price": 599,
+            "rating": 4.8,
+            "description": "A juicy beef burger prepared with Zafran's special spices, fresh lettuce, cheese, and signature sauce.",
+            "image": "assets/images/Burgers.jpg",
+            "addons": [
+                {
+                    "name": "Extra Cheese",
+                    "price": 100
+                },
+                {
+                    "name": "Extra Beef Patty",
+                    "price": 250
+                },
+                {
+                    "name": "Jalapeños",
+                    "price": 60
+                },
+                {
+                    "name": "Extra Sauce",
+                    "price": 50
+                },
+                {
+                    "name": "Fried Egg",
+                    "price": 100
+                },
+                {
+                    "name": "Extra Lettuce",
+                    "price": 40
+                },
+                {
+                    "name": "Onion Rings",
+                    "price": 120
+                },
+                {
+                    "name": "Mushrooms",
+                    "price": 80
+                },
+                {
+                    "name": "Olives",
+                    "price": 70
+                },
+                {
+                    "name": "Fries",
+                    "price": 150
+                }
+            ]
+        },
+        {
+            "name": "Zafrani special Beef Burger",
+            "category": "Burgers",
+            "price": 599,
+            "rating": 4.8,
+            "description": "A juicy beef burger prepared with Zafran's special spices, fresh lettuce, cheese, and signature sauce.",
+            "image": "assets/images/Burgers.jpg",
+            "addons": [
+                {
+                    "name": "Extra Cheese",
+                    "price": 100
+                },
+                {
+                    "name": "Extra Beef Patty",
+                    "price": 250
+                },
+                {
+                    "name": "Jalapeños",
+                    "price": 60
+                },
+                {
+                    "name": "Extra Sauce",
+                    "price": 50
+                },
+                {
+                    "name": "Fried Egg",
+                    "price": 100
+                },
+                {
+                    "name": "Extra Lettuce",
+                    "price": 40
+                },
+                {
+                    "name": "Onion Rings",
+                    "price": 120
+                },
+                {
+                    "name": "Mushrooms",
+                    "price": 80
+                },
+                {
+                    "name": "Olives",
+                    "price": 70
+                },
+                {
+                    "name": "Fries",
+                    "price": 150
+                }
+            ]
+        },
+        {
+            "name": "Chicken Cheese Burger",
+            "category": "Burgers",
+            "price": 799,
+            "rating": 4.5,
+            "description": "Crispy chicken fillet layered with melted cheese, fresh vegetables, and creamy signature sauce.",
+            "image": "assets/images/Burgers.jpg",
+            "addons": [
+                {
+                    "name": "Extra Cheese",
+                    "price": 100
+                },
+                {
+                    "name": "Extra Chicken Patty",
+                    "price": 220
+                },
+                {
+                    "name": "Jalapeños",
+                    "price": 60
+                },
+                {
+                    "name": "Extra Mayo",
+                    "price": 50
+                },
+                {
+                    "name": "Garlic Sauce",
+                    "price": 50
+                },
+                {
+                    "name": "Fried Egg",
+                    "price": 100
+                },
+                {
+                    "name": "Mushrooms",
+                    "price": 80
+                },
+                {
+                    "name": "Olives",
+                    "price": 70
+                },
+                {
+                    "name": "Onion Rings",
+                    "price": 120
+                },
+                {
+                    "name": "Fries",
+                    "price": 150
+                }
+            ]
+        },
+        {
+            "name": "Chicken Tikka",
+            "category": "BBQ",
+            "price": 699,
+            "rating": 4.9,
+            "description": "Tender chicken pieces marinated in traditional spices and grilled to perfection over a hot flame.",
+            "image": "assets/images/BBQ.jpg",
+            "addons": [
+                {
+                    "name": "Extra Chicken",
+                    "price": 200
+                },
+                {
+                    "name": "Extra Tikka Pieces",
+                    "price": 180
+                },
+                {
+                    "name": "Raita",
+                    "price": 80
+                },
+                {
+                    "name": "Mint Chutney",
+                    "price": 60
+                },
+                {
+                    "name": "Spicy Sauce",
+                    "price": 50
+                },
+                {
+                    "name": "Garlic Sauce",
+                    "price": 50
+                },
+                {
+                    "name": "Extra Salad",
+                    "price": 70
+                },
+                {
+                    "name": "Fries",
+                    "price": 150
+                },
+                {
+                    "name": "Naan",
+                    "price": 100
+                },
+                {
+                    "name": "Cheese",
+                    "price": 100
+                }
+            ]
+        },
+        {
+            "name": "Chicken Biryani",
+            "category": "Desi",
+            "price": 450,
+            "rating": 4.9,
+            "description": "Fragrant basmati rice layered with tender chicken, aromatic spices, saffron, and traditional herbs.",
+            "image": null,
+            "addons": [
+                {
+                    "name": "Extra Chicken",
+                    "price": 200
+                },
+                {
+                    "name": "Extra Rice",
+                    "price": 100
+                },
+                {
+                    "name": "Raita",
+                    "price": 80
+                },
+                {
+                    "name": "Salad",
+                    "price": 60
+                },
+                {
+                    "name": "Spicy Salan",
+                    "price": 70
+                },
+                {
+                    "name": "Extra Masala",
+                    "price": 50
+                },
+                {
+                    "name": "Fried Onions",
+                    "price": 60
+                },
+                {
+                    "name": "Boiled Egg",
+                    "price": 80
+                },
+                {
+                    "name": "Naan",
+                    "price": 100
+                },
+                {
+                    "name": "Pickle",
+                    "price": 40
+                }
+            ]
+        },
+        {
+            "name": "Chicken Alfredo",
+            "category": "Italian",
+            "price": 799,
+            "rating": 4.7,
+            "description": "Creamy Alfredo pasta tossed with tender chicken, parmesan cheese, herbs, and a rich white sauce.",
+            "image": "assets/images/Italian.jpg",
+            "addons": [
+                {
+                    "name": "Extra Chicken",
+                    "price": 200
+                },
+                {
+                    "name": "Extra Cheese",
+                    "price": 100
+                },
+                {
+                    "name": "Parmesan Cheese",
+                    "price": 120
+                },
+                {
+                    "name": "Mushrooms",
+                    "price": 80
+                },
+                {
+                    "name": "Olives",
+                    "price": 70
+                },
+                {
+                    "name": "Garlic Bread",
+                    "price": 150
+                },
+                {
+                    "name": "Extra Alfredo Sauce",
+                    "price": 100
+                },
+                {
+                    "name": "Jalapeños",
+                    "price": 60
+                },
+                {
+                    "name": "Fried Chicken",
+                    "price": 180
+                },
+                {
+                    "name": "Mozzarella",
+                    "price": 120
+                }
+            ]
+        },
+        {
+            "name": "Pulao",
+            "category": "Desi",
+            "price": 765,
+            "rating": null,
+            "description": null,
+            "image": null,
+            "addons": []
+        },
+        {
+            "name": "Malai Boti",
+            "category": "BBQ",
+            "price": 500,
+            "rating": null,
+            "description": null,
+            "image": null,
+            "addons": []
+        },
+        {
+            "name": "White Sauce Mushroom Pasta",
+            "category": "Italian",
+            "price": 1050,
+            "rating": null,
+            "description": null,
+            "image": null,
+            "addons": []
+        },
+        {
+            "name": "Chicken Burger",
+            "category": "Burgers",
+            "price": 750,
+            "rating": null,
+            "description": null,
+            "image": "assets/images/Burgers.jpg",
+            "addons": []
+        },
+        {
+            "name": "Murgh Makhani",
+            "category": "Desi",
+            "price": 1850,
+            "rating": null,
+            "description": null,
+            "image": "assets/images/murghmakhani.jpg",
+            "addons": []
+        },
+        {
+            "name": "Signature Saffron Biryani",
+            "category": "Desi",
+            "price": null,
+            "rating": 4.8,
+            "description": "Aromatic basmati rice cooked with tender lamb, infused with authentic Kashmiri saffron, cardamom, and a blend of secret heritage spices.",
+            "image": "assets/images/zafranbiryani.jpg",
+            "addons": [],
+            "price_note": "Firestore record shows 240, but the currency and menu price are unconfirmed."
+        },
+        {
+            "name": "Truffle Risotto",
+            "category": "Desi",
+            "price": null,
+            "rating": null,
+            "description": null,
+            "image": "assets/images/truffle.jpg",
+            "addons": [],
+            "price_note": "Recovered order example shows 24, but the currency and menu price are unconfirmed."
+        },
+        {
+            "name": "Zafran Signature Kabab",
+            "category": "BBQ",
+            "price": null,
+            "rating": null,
+            "description": null,
+            "image": "assets/images/SeekhKabab.jpg",
+            "addons": [],
+            "price_note": "Recovered order example shows 38, but the currency and menu price are unconfirmed."
+        },
+        {
+            "name": "Zafran Special Biryani",
+            "category": "Desi",
+            "price": 1250,
+            "rating": null,
+            "description": "Premium basmati rice slow-cooked with tender mutton, saffron, and our secret blend...",
+            "image": "assets/images/zafranbiryani.jpg",
+            "addons": []
+        }
+    ]
+}
